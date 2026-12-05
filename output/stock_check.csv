@@ -1,0 +1,11 @@
+ingredient,unit,opening,purchased,used_in_sales,wasted,expected_closing,counted,variance,waste_cost_rm,missing_cost_rm,status
+Chicken,kg,15,45,45.5,1.5,13,11.2,-1.8,18.75,22.50,MISSING
+Ikan Bilis,kg,3,4,4.76,0,2.24,2,-0.24,0.00,6.72,MISSING
+Susu Pekat,can,24,24,38.1,0,9.9,9,-0.9,0.00,3.78,MISSING
+Sambal Paste,kg,5,8,10.76,0,2.24,2.2,-0.04,0.00,0.56,MISSING
+Cooking Oil,l,10,0,4.26,0,5.74,5.7,-0.04,0.00,0.32,MISSING
+Rice,kg,40,30,55.86,1.5,12.64,12.6,-0.04,4.80,0.13,MISSING
+Egg,pcs,120,210,238,8,84,84,0,3.60,0.00,OK
+Kangkung,kg,4,12,12.4,1.2,2.4,2.4,0,6.60,0.00,OK
+Santan,l,6,6,7.14,1,3.86,3.9,0.04,6.00,0.00,EXTRA
+Teh Bag,pcs,300,200,381,0,119,,,0.00,0.00,NOT COUNTED

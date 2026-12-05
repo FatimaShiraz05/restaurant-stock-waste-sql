@@ -1,0 +1,7 @@
+date,ingredient,qty,reason
+2026-12-02,Chicken,1.5,expired
+2026-12-04,Rice,2,burnt
+2026-12-05,Egg,6,dropped
+2026-12-05,Chicken,0.5,Expired
+2026-12-06,Egg,abc,dropped
+2026-12-06,Egg,3,
